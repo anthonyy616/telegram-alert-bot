@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Data
+alerts.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs/Tools
+.agent/
+.vscode/
